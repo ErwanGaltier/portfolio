@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio étudiant de Galtier Erwan Yanis, étudiant en IGGLIA à l'ISPM.">
+    <meta name="theme-color" content="#080808">
+    <title>Erwan Galtier — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navigation principale">
+            <a class="brand" href="#accueil" aria-label="Accueil — Erwan Galtier">EG<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a class="nav-link active" href="#accueil">Accueil</a></li>
+                <li><a class="nav-link" href="#apropos">À propos</a></li>
+                <li><a class="nav-link" href="#formation">Formation</a></li>
+                <li><a class="nav-link" href="#projets">Projets</a></li>
+                <li><a class="nav-link" href="#competences">Compétences</a></li>
+                <li><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Passer au thème clair" title="Changer de thème">
+                <span class="theme-icon" id="themeIcon">☀</span>
+                <span class="theme-label" id="themeLabel">Clair</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- INTRODUCTION -->
+        <section class="hero section container" id="accueil">
+            <div class="hero-main reveal">
+                <p class="eyebrow"><span class="availability-dot"></span> PORTFOLIO / 2026—2027</p>
+                <p class="hero-greeting">Bonjour, je suis</p>
+                <h1>Galtier <span>Erwan Yanis</span></h1>
+                <h2>Étudiant en informatique <span class="accent">&amp; futur développeur</span></h2>
+                <p class="hero-description">
+                    Étudiant en deuxième année d'IGGLIA à l'ISPM. Je m'intéresse à la programmation,
+                    au développement web et à la conception de bases de données.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projets">Découvrir mes projets <span>↗</span></a>
+                    <a class="button button-ghost" href="#contact">Me contacter</a>
+                </div>
+                <p class="hero-location"><span>⌖</span> Antananarivo, Madagascar</p>
+            </div>
+
+            <aside class="hero-aside reveal" aria-label="Situation actuelle et domaines d'intérêt">
+                <div class="portrait-card">
+                    <img src="photo.jpg" alt="Portrait de Galtier Erwan Yanis" onerror="this.style.display='none'; document.getElementById('photoFallback').hidden=false;">
+                    <div class="portrait-fallback" id="photoFallback" hidden>
+                        <strong>EG<span>.</span></strong>
+                        <small>ÉTUDIANT IGGLIA · PORTFOLIO</small>
+                    </div>
+                    <div class="portrait-caption"><span class="availability-dot"></span> En formation et en progression</div>
+                </div>
+                <div class="currently-card">
+                    <p class="micro-label">ACTUELLEMENT</p>
+                    <h3>IGGLIA 2A</h3>
+                    <p>ISPM · 2026—2027</p>
+                    <div class="card-separator"></div>
+                    <p class="micro-label">CENTRES D'INTÉRÊT</p>
+                    <div class="interest-tags"><span>SQL</span><span>Web</span><span>Programmation</span></div>
+                </div>
+            </aside>
+        </section>
+
+        <!-- À PROPOS -->
+        <section class="section section-alt" id="apropos">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">01 — À PROPOS</p>
+                    <h2>Apprendre, pratiquer,<br><span class="accent">construire.</span></h2>
+                </div>
+                <div class="about-layout">
+                    <p class="about-lead reveal">Je m'intéresse à la manière dont la technologie peut transformer une idée en solution concrète.</p>
+                    <div class="about-copy reveal">
+                        <p>Je suis étudiant en deuxième année de Licence en Informatique de Gestion, Génie Logiciel et Intelligence Artificielle (IGGLIA) à l'Institut Supérieur Polytechnique de Madagascar (ISPM).</p>
+                        <p>Je développe progressivement mes compétences en programmation, en développement web et en bases de données. SQL est actuellement le domaine dans lequel je me sens le plus à l'aise, tout en continuant à apprendre et à pratiquer.</p>
+                        <p>Mon objectif est d'intégrer une entreprise dans le cadre d'un stage afin de découvrir le travail en équipe et de mettre en pratique mes connaissances.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMATION -->
+        <section class="section container" id="formation">
+            <div class="section-heading reveal">
+                <p class="eyebrow">02 — PARCOURS</p>
+                <h2>Ma <span class="accent">formation.</span></h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item reveal">
+                    <span class="timeline-date">2026 — 2027</span>
+                    <div class="timeline-body">
+                        <p class="micro-label">EN COURS</p>
+                        <h3>Deuxième année de Licence — IGGLIA 2A</h3>
+                        <p class="muted">ISPM · Institut Supérieur Polytechnique de Madagascar</p>
+                        <p>Informatique de Gestion, Génie Logiciel et Intelligence Artificielle.</p>
+                    </div>
+                </article>
+                <article class="timeline-item reveal">
+                    <span class="timeline-date">2024</span>
+                    <div class="timeline-body">
+                        <p class="micro-label">DIPLÔME</p>
+                        <h3>Baccalauréat — Série S</h3>
+                        <p class="muted">Madagascar</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROJETS -->
+        <section class="section section-alt" id="projets">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">03 — SÉLECTION DE TRAVAUX</p>
+                    <h2>Projets <span class="accent">réalisés.</span></h2>
+                    <p class="section-intro">Quelques travaux réalisés ou abordés pendant mon parcours de formation.</p>
+                </div>
+                <article class="project-card reveal">
+                    <div class="project-index"><span>PROJET</span><strong>01</strong></div>
+                    <div class="project-content">
+                        <p class="micro-label">PROJET ÉTUDIANT</p>
+                        <h3>Bé Tax — Application Guide Taxi-Bé</h3>
+                        <p>Projet d'application conçu comme un guide destiné aux utilisateurs du réseau Taxi-Bé à Antananarivo.</p>
+                        <p><strong>Ma contribution :</strong> participation à la conception de l'interface utilisateur et au travail Front-end, principalement avec HTML et CSS.</p>
+                        <div class="tag-list"><span>HTML</span><span>CSS</span><span>Front-end</span><span>Interface utilisateur</span></div>
+                        <p class="project-footnote">Des captures d'écran et des détails supplémentaires pourront être ajoutés lorsque les éléments du projet seront disponibles.</p>
+                    </div>
+                    <div class="project-arrow" aria-hidden="true">↗</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- COMPÉTENCES -->
+        <section class="section container" id="competences">
+            <div class="section-heading reveal">
+                <p class="eyebrow">04 — SAVOIR-FAIRE</p>
+                <h2>Compétences <span class="accent">techniques.</span></h2>
+                <p class="section-intro">Des connaissances acquises et développées progressivement au cours de ma formation.</p>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card skill-featured reveal">
+                    <div class="skill-topline"><span class="skill-symbol">DB</span><span class="skill-category">BASES DE DONNÉES</span></div>
+                    <h3>SQL</h3>
+                    <p>Mon point fort actuel : requêtes et bases de données relationnelles.</p>
+                    <span class="skill-status">Point fort actuel · En progression</span>
+                </article>
+                <article class="skill-card reveal">
+                    <div class="skill-topline"><span class="skill-symbol">&lt;/&gt;</span><span class="skill-category">WEB</span></div>
+                    <h3>HTML &amp; CSS</h3>
+                    <p>Structure des pages web et mise en forme des interfaces.</p>
+                    <span class="skill-status">En apprentissage</span>
+                </article>
+                <article class="skill-card reveal">
+                    <div class="skill-topline"><span class="skill-symbol">C</span><span class="skill-category">PROGRAMMATION</span></div>
+                    <h3>C &amp; Python</h3>
+                    <p>Programmation et apprentissage des bases de l'algorithmique.</p>
+                    <span class="skill-status">En apprentissage</span>
+                </article>
+                <article class="skill-card reveal">
+                    <div class="skill-topline"><span class="skill-symbol">JS</span><span class="skill-category">WEB</span></div>
+                    <h3>JavaScript</h3>
+                    <p>Notions de programmation et d'interactivité côté navigateur.</p>
+                    <span class="skill-status">Notions / apprentissage</span>
+                </article>
+                <article class="skill-card reveal">
+                    <div class="skill-topline"><span class="skill-symbol">PHP</span><span class="skill-category">WEB</span></div>
+                    <h3>PHP</h3>
+                    <p>Découverte de la programmation côté serveur.</p>
+                    <span class="skill-status">Notions / apprentissage</span>
+                </article>
+                <article class="skill-card reveal">
+                    <div class="skill-topline"><span class="skill-symbol">J</span><span class="skill-category">PROGRAMMATION</span></div>
+                    <h3>Java</h3>
+                    <p>Initiation à la programmation en Java.</p>
+                    <span class="skill-status">Notions / apprentissage</span>
+                </article>
+            </div>
+            <div class="tools-panel reveal">
+                <div><p class="micro-label">ENVIRONNEMENT DE TRAVAIL</p><h3>Outils utilisés</h3></div>
+                <div class="tag-list"><span>Visual Studio Code</span><span>Code::Blocks</span></div>
+            </div>
+        </section>
+
+        <!-- LANGUES -->
+        <section class="section section-alt" id="langues">
+            <div class="container language-layout">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">05 — COMMUNICATION</p>
+                    <h2>Langues <span class="accent">parlées.</span></h2>
+                </div>
+                <div class="language-list reveal">
+                    <div class="language-row"><strong>Français</strong><span>DELF B2</span></div>
+                    <div class="language-row"><strong>Anglais</strong><span>C1</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section container contact-section" id="contact">
+            <div class="contact-box reveal">
+                <p class="eyebrow">06 — CONTACT</p>
+                <h2>Une opportunité de stage<br><span class="accent">ou une idée à discuter ?</span></h2>
+                <p>Je suis ouvert aux échanges et aux opportunités de stage en informatique. N'hésitez pas à me contacter.</p>
+                <div class="contact-grid">
+                    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=galtier.yanis%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Écrire à Erwan avec Gmail">
+                        <span class="contact-label">GMAIL</span>
+                        <strong>galtier.yanis@gmail.com</strong>
+                        <span class="contact-hint">Ouvrir un nouveau message</span>
+                        <span class="contact-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a href="https://wa.me/261324775549?text=Bonjour%20Erwan%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." target="_blank" rel="noopener noreferrer" aria-label="Contacter Erwan sur WhatsApp au +261 32 47 755 49">
+                        <span class="contact-label">WHATSAPP</span>
+                        <strong>+261 32 47 755 49</strong>
+                        <span class="contact-hint">Envoyer un message directement</span>
+                        <span class="contact-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a href="https://github.com/ErwanGaltier" target="_blank" rel="noopener noreferrer" aria-label="Voir le profil GitHub d'Erwan">
+                        <span class="contact-label">GITHUB</span>
+                        <strong>ErwanGaltier</strong>
+                        <span class="contact-hint">Voir mes dépôts et projets</span>
+                        <span class="contact-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="brand" href="#accueil">EG<span>.</span></a>
+            <p>© <span id="year"></span> Galtier Erwan Yanis. Conçu avec HTML, CSS &amp; JavaScript.</p>
+            <a href="#accueil" class="back-top">Retour en haut ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
